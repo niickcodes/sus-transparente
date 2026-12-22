@@ -1,6 +1,6 @@
 # SUS Transparente
 
-> **Protótipo de transparência explicável para filas da saúde pública** — desenvolvido para o **1º Hackathon Tech Girls (Tema: Saúde Pública)**.
+> **Protótipo de transparência explicável para filas da saúde pública** - desenvolvido para o **1º Hackathon Tech Girls (Tema: Saúde Pública)**.
 
 ---
 
