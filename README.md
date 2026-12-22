@@ -6,13 +6,13 @@
 
 ## 1. O Problema: Por que olhar o SUS Transparente se o SUS já marca dia de consulta?
 
-Na atenção básica (UBS), consultas simples costumam sair com data marcada. **Porém, para especialidades (Ortopedia, Cardiologia, Oftalmologia), exames complexos e cirurgias**, o cidadão **não sai com data definida**: ele recebe um protocolo de encaminhamento e entra na **fila de regulação**, onde pode aguardar semanas ou meses até surgir uma vaga.
+Nas Unidades Básicas de Saúde (UBS), consultas simples costumam sair com data marcada. **Porém, para especialidades (Ortopedia, Cardiologia, Oftalmologia), exames complexos e cirurgias**, o cidadão **não sai com data definida**: ele recebe um protocolo de encaminhamento e entra na **fila de regulação**, onde pode aguardar semanas ou meses até surgir uma vaga.
 
 É justamente **nesse período de espera** (entre o pedido e o dia da marcação, ou quando há remarcações por imprevistos) que hoje falta transparência:
-- O paciente não sabe sua posição nem **por que** outras pessoas foram chamadas antes;
+- O paciente não sabe sua posição nem **por qual motivo** outras pessoas foram chamadas antes;
 - Não enxerga se falta algum exame pré-operatório para liberar sua vaga;
 - A falta de informação gera ansiedade, idas desnecessárias à UBS e judicialização;
-- Na ponta da gestão, falta visibilidade rápida de **em qual etapa** a fila regional travou (agenda, anestesista, equipamento ou absenteísmo).
+- Na ponta da gestão, falta visibilidade rápida de **em qual etapa** a fila regional travou (agenda, anestesista, equipamento, desistências ou faltas).
 
 > **Em resumo:** quando a vaga já tem dia marcado, o paciente só precisa comparecer. O **SUS Transparente** resolve o **antes**: transforma os meses de espera na fila da regulação em informação clara, auditável e humana.
 
@@ -26,7 +26,7 @@ O sistema conecta **duas visões em tempo real** sobre os mesmos dados:
 - **Busca por protocolo sintético** (sem exigir cadastro ou senha, pensado para todas as idades, com botão **Aumentar Letra (A+)**).
 - **Resumo da Posição:** posição atual, faixa estimada de espera, unidade, especialidade e classificação de risco.
 - **Sua Pontuação Individual (`0–100 pts`):** decomposição transparente dos critérios aplicados (*Classificação de Risco Clínica*, *Tempo de Espera Acumulado*, *Janela Terapêutica* e *Elegibilidade a Mutirão*).
-- **Comparação com a Fila (LGPD):** explica quem está **na frente** e quem está **atrás** usando apenas **grupos clínicos anonimizados** — zero exposição de nomes, CPFs ou prontuários de terceiros.
+- **Comparação com a Fila (LGPD):** explica quem está **na frente** e quem está **atrás** usando apenas **grupos clínicos anonimizados** - zero exposição de nomes, CPFs ou prontuários de terceiros.
 - **Histórico de Mudanças (Auditoria):** linha do tempo cronológica mostrando avanços e recuos na fila (ex.: entrada de urgências ou abertura de mutirão).
 - **Comprovante Versionado:** gera resumo verificável com data/hora, versão da fila e hash simulado.
 - **Avisos Regionais:** comunicado de campanhas da região (ex.: *Mutirão da Dengue*, *Dia D de Vacinação*, *Mutirão Preventivo*).
